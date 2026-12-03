@@ -28,8 +28,11 @@ You must install the following for this mod to work:
 # Install
 1. Download a zip.
 2. Unzip the archive and you should get `gui`, `PnFMods`, `ModSchemas`, `ForgeBlueprints` folders, and `PnFModsLoader.py`.
-3. Move them to `(wows)/bin/(latest_number)/res_mods/`. So the path will look like `res_mods/gui/unbound2/mods/wows_paint.unbound`
+3. Move them to `(wows)/bin/(latest_number)/res_mods/`. So the path will look like `res_mods/gui/unbound2/@ttaro/wows_paint.unbound`
 4. Done!
+
+> [!IMPORTANT]
+> Updating from an older version? Delete `res_mods/gui/unbound2/mods/wows_paint.unbound` first. The file moved to `gui/unbound2/@ttaro/wows_paint.unbound`, and the old one left in place can break the mod.
 
 # Note on `ModSchemas/`
 
